@@ -1,2 +1,2 @@
 name = input("Zadej svoje jméno:")
-print("Ahoj, svete!")
+print(f"Ahoj, {name}!")
